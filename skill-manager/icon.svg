@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="skillManagerCard" x1="10" y1="7" x2="26" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B8FEF"/>
+      <stop offset="1" stop-color="#3568D4"/>
+    </linearGradient>
+    <linearGradient id="skillManagerToggle" x1="15" y1="21" x2="32" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#29B88B"/>
+      <stop offset="1" stop-color="#16876B"/>
+    </linearGradient>
+  </defs>
+  <rect x="8.5" y="5.5" width="19" height="23.5" rx="4.5" fill="#BBD1FA"/>
+  <rect x="7" y="7" width="19" height="23.5" rx="4.5" fill="url(#skillManagerCard)"/>
+  <path d="M11.5 13.1h10M11.5 17.6h7.2" fill="none" stroke="#F6FAFF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="15" y="21" width="17" height="10" rx="5" fill="url(#skillManagerToggle)"/>
+  <circle cx="27" cy="26" r="2.75" fill="#F3FFFA"/>
+</svg>

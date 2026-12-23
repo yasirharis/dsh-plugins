@@ -1,0 +1,8 @@
+{
+    "commit":  "35c0b3066f039a5e49f07faec2585270da15e37f",
+    "name":  "Caveman response skill",
+    "source":  "https://github.com/JuliusBrussee/caveman",
+    "notes":  "SKILL.md is the upstream source; lib/caveman.js is the shortened DSH adaptation",
+    "tag":  "v5.1.0",
+    "license":  "Apache-2.0"
+}

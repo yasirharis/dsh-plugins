@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ultra saver",
+    "description": "使用 Caveman 风格的精简回复和 RTK 处理成功的 shell 输出，以减少 token 消耗。失败、警告、已截断和不支持的结果保持原样；压缩前会保存完整原文。提供 /ultra-saver caveman-stats 与 /ultra-saver rtk-gain 命令，并在插件详情页显示“Savings”区域。完全在本地运行，不修改任何模型提供商、代理、凭据或网络设置。"
+  }
+}

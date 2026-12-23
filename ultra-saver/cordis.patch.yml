@@ -1,0 +1,4 @@
+- insert:
+    - id: ultra-saver
+      name: '@local/ultra-saver'
+      config: {}

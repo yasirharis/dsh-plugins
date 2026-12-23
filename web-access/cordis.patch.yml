@@ -1,0 +1,9 @@
+# One Host plugin row. The listener and auto sign-in defaults live in index.js;
+# override them here to change the address or disable automatic sign-in.
+- insert:
+    - id: web-access
+      name: '@local/web-access'
+      config:
+        host: 127.0.0.1
+        port: 19387
+        autoLogin: true

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ultra saver",
+    "description": "Cuts token use with Caveman-style concise replies and RTK filtering of successful shell output. Keeps failed, warning, truncated, and unsupported output unchanged, and saves the exact original before condensing. Adds the /ultra-saver caveman-stats and /ultra-saver rtk-gain commands and a Savings section on this plugin's page. Runs locally and never changes providers, proxies, credentials, or network settings."
+  }
+}

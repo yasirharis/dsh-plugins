@@ -1,0 +1,9 @@
+{
+    "version":  "1.4.0",
+    "name":  "RTK",
+    "source":  "https://github.com/rtk-ai/rtk",
+    "binary":  "rtk.exe",
+    "sha256":  "170aa3d740ebeea2ab33828be5ea5afd5fc7b953a47d58d53e196bb8411042ab",
+    "notes":  "Windows x64 binary from the installed official WinGet package; used locally through fixed-argv stdin pipe and gain calls",
+    "license":  "Apache-2.0"
+}

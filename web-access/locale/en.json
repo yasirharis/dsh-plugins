@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web access",
+    "description": "Opens this Host's web GUI in a browser at http://127.0.0.1:19387/ by default, so you can use the same sessions outside the desktop window. A browser on this computer is signed in automatically with the Host launch token when you navigate to the page. Change host, port, autoLogin, or autoLoginHosts in the profile's cordis.patch.yml."
+  }
+}

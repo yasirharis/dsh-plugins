@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web 访问",
+    "description": "默认在 http://127.0.0.1:19387/ 上提供此 Host 的 Web 界面，让你可以在桌面窗口之外使用同一批会话。在本机浏览器中打开该页面时，会使用 Host 启动令牌自动登录。可在 profile 的 cordis.patch.yml 中修改 host、port、autoLogin 或 autoLoginHosts。"
+  }
+}

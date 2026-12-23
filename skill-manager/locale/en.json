@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill manager",
+    "description": "Adds a Skills tab to the session's right sidebar. Open the right sidebar, choose Skills, and switch individual skills on or off for the current session. A disabled skill is omitted from the next skill catalog and cannot be loaded with the skill tool or its slash-name gesture; enabling it restores access. Changes apply from the next model step. Instructions already loaded earlier in the conversation remain in its history, and other sessions and subagents are unaffected. Turning the plugin off removes the tab and restores every skill."
+  }
+}
