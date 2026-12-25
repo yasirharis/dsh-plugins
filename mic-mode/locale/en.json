@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mic mode",
+    "description": "Adds a hold-to-talk microphone beside the composer's model selector. Hold the mic with a mouse, touch, or Space/Enter, speak in English or Bahasa Indonesia, then release to insert the transcript into the draft. The language is detected automatically. Recognition uses the DeepSeek speech API and requires a signed-in DeepSeek account or API key; audio is sent to that service and billed. Disabling the plugin removes the mic and its speech rows."
+  }
+}

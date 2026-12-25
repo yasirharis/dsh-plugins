@@ -1,0 +1,13 @@
+# Mic mode composes the shipped speech-to-text service and the DeepSeek cloud
+# recognizer. DeepSeek detects English and Bahasa Indonesia automatically; no
+# local model download is required.
+- insert:
+    - id: mic-mode-speech
+      name: '@deepseek-ai/dsh-experimental-speech-to-text'
+      config:
+        defaultProvider: deepseek-asr
+        language: auto
+    - id: mic-mode-speech-deepseek
+      name: '@deepseek-ai/dsh-speech-to-text-deepseek'
+    - id: mic-mode
+      name: '@local/dsh-mic-mode'

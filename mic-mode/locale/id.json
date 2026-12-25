@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mode mikro",
+    "description": "Menambahkan mikrofon tahan-untuk-bicara di samping pemilih model composer. Tahan mikrofon dengan mouse, sentuhan, atau Space/Enter, bicara dalam bahasa Inggris atau Bahasa Indonesia, lalu lepaskan untuk menyisipkan transkrip ke draf. Bahasanya dideteksi otomatis. Pengenalan memakai API suara DeepSeek dan membutuhkan akun DeepSeek yang sudah masuk atau kunci API; audio dikirim ke layanan itu dan ditagihkan. Menonaktifkan plugin akan menghapus mikrofon dan baris suaranya."
+  }
+}
